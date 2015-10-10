@@ -14,4 +14,5 @@
 9. Type in the following command and press enter
     1. If on Windows: `pip install flask unirest`
     2. If on Mac: `sudo pip install flask unirest`
-10. You're now ready to start the workshop!
+10. Sign up for an account at Mashape: https://www.mashape.com/signup
+11. You're now ready to start the workshop!
