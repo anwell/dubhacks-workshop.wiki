@@ -19,16 +19,18 @@
 
 ## At the workshop
 Begin by copying and pasting the following code into your `dubhacksworkshop` folder and name it `app.py`
+```
 from flask import Flask
 from flask import render_template
 from flask import request
 import unirest
 
 app = Flask(__name__)
-### Put code below here
+#Put code below here
 
 
 
-### Put code above here
+# Put code above here
 if __name__ == '__main__':
 	app.run(debug=True)
+```
