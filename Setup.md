@@ -11,7 +11,7 @@
 7. Drag the `dubhacksworkshop` folder onto the Terminal application. The application should look like this:
     ![terminal](http://i.imgur.com/okUeE7d.png)
 8. Press enter
-9. Type in the following command and press enter;
-```
-pip install flask unirest
-```
+9. Type in the following command and press enter
+    1. If on Windows: `pip install flask unirest`
+    2. If on Mac: `sudo pip install flask unirest`
+10. You're now ready to start the workshop!
