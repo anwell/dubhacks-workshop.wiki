@@ -2,13 +2,14 @@
 2. Create a folder called `dubhacksworkshop` on your computer.
 3. Download [ngrok](https://ngrok.com/), unzip it, and put the `ngrok.exe` or `ngrok` file into the `dubhacksworkshop` folder you created
 4. Install [Python 2.7.10](https://www.python.org/downloads/)
-    a. If you're on Windows, make sure you set "Add python.exe to PATH" to "Will be installed on local hard drive"
+
+    1. If you're on Windows, make sure you set "Add python.exe to PATH" to "Will be installed on local hard drive"
 
     ![Python](http://cdn5.howtogeek.com/wp-content/uploads/2014/10/Python-8.jpg)
 5. Open the application "Terminal" on Mac or "Command Prompt" on Windows
 6. Type in `cd ` (note the space at the end)
 7. Drag the `dubhacksworkshop` folder onto the Terminal application. The application should look like this:
-    ![terminal](http://imgur.com/okUeE7d)
+    ![terminal](http://i.imgur.com/okUeE7d.png)
 8. Press enter
 9. Type in the following command and press enter;
 ```
