@@ -36,3 +36,44 @@ if __name__ == '__main__':
 ```
 
 https://market.mashape.com/ismaelc/yoda-speak
+
+
+```
+from flask import Flask
+from flask import render_template
+from flask import request
+import unirest
+
+app = Flask(__name__)
+#Put code below here
+
+@app.route('/')
+def home():
+    return render_template('home.html')
+
+@app.route('/yoda')
+def yoda():
+    # These code snippets use an open-source library. http://unirest.io/python
+    sentence = "Welcome. I am making a website."
+    response = unirest.get(
+        "https://yoda.p.mashape.com/yoda?sentence=" + sentence,
+          headers={
+            "X-Mashape-Key": "UrPgYMW7BqmshJbERNUbFsZE6h1vp14wFsTjsnPDu8bD5UTaf0",
+            "Accept": "text/plain"
+          }
+        )
+    return response.body
+
+@app.route('/about')
+def about():
+    return 'This is the about page'
+
+# Put code above here
+if __name__ == '__main__':
+    app.run(debug=True)
+
+
+# 1. Create templates folder
+# 2. Create templates/home.html file
+# 3. Change line 11 to ... render_template('home.html')
+```
